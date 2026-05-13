@@ -37,10 +37,12 @@
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-%2314354C.svg?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
 
 #### 🖥️ Frameworks
 
-![Spring](https://img.shields.io/badge/Spring%20Boot%20-%2334A853.svg?style=for-the-badge&logo=git&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring%20Boot%20-%2334A853.svg?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node](https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=laravel&logoColor=white)
 
@@ -73,11 +75,16 @@
  ### ⏱ Streak Stats
  
  <div align=center>
-  
- [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=Kiro061&theme=react-dark&background=1E2B3C&border=B2E0FF&stroke=000439&ring=95CCFF&fire=95CCFF&currStreakNum=95CCFF&sideNums=95CCFF&currStreakLabel=95CCFF&sideLabels=95CCFF&dates=FFFFFF)](https://git.io/streak-stats)
+ <p align="center">
+  <a href="https://github.com/Kiro061">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Kiro061&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  </a> 
+    
+ <p align="center">
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Kiro061&theme=dark&hide_border=true"/>
+</p>
+</div>
 
- </div>
- 
  ### 📈 Activity Graph
  
  [![Kiro061 github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Kiro061&theme=react-dark)](https://github.com/Kiro061/github-readme-activity-graph)

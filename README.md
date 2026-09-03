@@ -84,11 +84,6 @@
   <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Kiro061&theme=dark&hide_border=true"/>
 </p>
 </div>
-
- ### 📈 Activity Graph
- 
- [![Kiro061 github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Kiro061&theme=react-dark)](https://github.com/Kiro061/github-readme-activity-graph)
-
 ### 📊 Most Used Language
 
  <div align=center>
@@ -96,14 +91,6 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Kiro061&theme=onedark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
   
  </div>
- 
- ### 🏆 Profile Trophies
-
-<div align=center>
- 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Kiro061&theme=onedark&title=-Reviews&no-frame=true&margin-w=4&margin-h=4)](https://github.com/ryo-ma/github-profile-trophy)
-  
-</div>
 
 ---
 
